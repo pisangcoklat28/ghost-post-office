@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kantor Pos Hantu</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #141a33; height: 100%; overflow: hidden; }
+  #game { position: fixed; inset: 0; touch-action: none; cursor: none; display: block; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<p id="status" role="status">Kantor Pos Hantu. Klik untuk memulai malam.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
